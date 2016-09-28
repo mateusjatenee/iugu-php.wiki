@@ -2,5 +2,5 @@ Antes de tudo, obrigado por utilizar essa biblioteca! Aproveito para agradecer o
 
 
 * [Token](https://github.com/mateusjatenee/iugu-php/wiki/Token)
-* Charge
+* [Charge](https://github.com/mateusjatenee/iugu-php/wiki/Charge)
 * Customer
